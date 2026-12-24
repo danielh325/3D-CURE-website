@@ -1,6 +1,6 @@
 # 3D CURE — Website
 
-Source for **[3d-cure.us](https://3d-cure.us)**, the site for 3D CURE. 3D CURE designs **affordable 3D-printed prosthetics and orthoses** to widen access to orthopedic care in Ethiopia.
+Source for **[3d-cure.vercel.app](https://3d-cure.vercel.app)**, the site for 3D CURE. 3D CURE designs **affordable 3D-printed prosthetics and orthoses** to widen access to orthopedic care in Ethiopia.
 
 ## Highlights
 - **Interactive 3D viewer:** visitors can rotate and zoom real hand-brace designs (`assets/models/*.stl`) in the browser. Built with Three.js, `STLLoader` and `OrbitControls`.
