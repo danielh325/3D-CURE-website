@@ -22,7 +22,7 @@
     --radius-card: 20px;
     --gutter: clamp(20px, 4vw, 40px);
     --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
-    --font: "Montserrat", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI Variable Display", "Segoe UI", Roboto, "Noto Sans Ethiopic", system-ui, sans-serif;
+    --font: "Archivo", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI Variable Display", "Segoe UI", Roboto, "Noto Sans Ethiopic", system-ui, sans-serif;
 }
 
 /* The same dark values serve the system setting and the manual choice */
@@ -83,10 +83,10 @@ ol, ul { list-style: none; }
 a { color: inherit; }
 button, input, textarea { font: inherit; color: inherit; }
 
-h1, h2, h3 { font-weight: 700; text-wrap: balance; }
-h1 { font-size: clamp(2.5rem, 6vw, 4rem); line-height: 1.05; letter-spacing: -0.028em; }
-h2 { font-size: clamp(2rem, 4.4vw, 3.25rem); line-height: 1.1; letter-spacing: -0.024em; }
-h3 { font-size: 1.25rem; line-height: 1.25; letter-spacing: -0.015em; }
+h1, h2, h3 { font-weight: 800; word-spacing: 0.06em; text-wrap: balance; }
+h1 { font-size: clamp(2.5rem, 6vw, 4.75rem); line-height: 1.05; letter-spacing: -0.03em; }
+h2 { font-size: clamp(2rem, 4.4vw, 3.25rem); line-height: 1.1; letter-spacing: -0.03em; }
+h3 { font-size: 1.25rem; line-height: 1.25; letter-spacing: -0.02em; }
 p, dt, figcaption { text-wrap: pretty; }
 
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
