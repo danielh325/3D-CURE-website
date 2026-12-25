@@ -193,6 +193,11 @@
     box-shadow: 0 4px 6px rgba(42, 182, 176, 0.25);
 }
 
+/* outranks `.portfolio_section1 a`, which hid the label */
+.portfolio_section1 .primary_btn1 {
+    color: white;
+}
+
 .primary_btn1:hover {
     background-color: var(--primary-dark1);
     color: white;
