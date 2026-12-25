@@ -1,17 +1,68 @@
-# 3D CURE — Website
+<div align="center">
 
-Source for **[3d-cure.vercel.app](https://3d-cure.vercel.app)**, the site for 3D CURE. 3D CURE designs **affordable 3D-printed prosthetics and orthoses** to widen access to orthopedic care in Ethiopia.
+# 3D CURE
+
+**Affordable 3D-printed prosthetics and orthoses, designed in Ethiopia**
+
+<img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
+<img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white">
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+<img alt="Three.js" src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white">
+
+[Live site](https://3d-cure.vercel.app) · [Instagram](https://www.instagram.com/3d_cure25/) · [Portfolio](https://danielh325.github.io/eunchan/)
+
+<img src="docs/preview.png" alt="3D CURE home page with a 3D-printed hand brace" width="100%">
+
+</div>
+
+## Overview
+
+3D CURE designs custom prosthetics, orthoses and braces that cost less than conventional devices, to widen access to orthopedic care in Ethiopia. This repo is its website.
 
 ## Highlights
-- **Interactive 3D viewer:** visitors can rotate and zoom real hand-brace designs (`assets/models/*.stl`) in the browser. Built with Three.js, `STLLoader` and `OrbitControls`.
-- **Portfolio and process pages** show how a device goes from scan to print to fitting.
-- **SEO:** JSON-LD structured data for the Organization, WebSite and FAQPage schemas, plus `sitemap.xml` and `robots.txt`.
-- Responsive and built without a framework: plain HTML, CSS and JS with no build step.
+
+- **Real 3D model:** the home page shows an actual hand-brace design, turning in the browser.
+- **From scan to fitting:** the process section explains how a device is made.
+- **Search-ready:** structured data for the organization, website and FAQ, plus a sitemap.
+- **Dark mode** and a responsive layout.
+
+## How it works
+
+Plain HTML, CSS and JavaScript with no build step. Three.js and `STLLoader` render the brace. The site loads `hand-brace-web.stl`, a 2.2 MB copy of the 16.6 MB original print file, so it appears quickly. The contact form posts to Formspree.
 
 ## Tech stack
-HTML5 · CSS3 · JavaScript · Three.js · `<model-viewer>`
 
-## Run locally
+HTML5 · CSS3 · JavaScript · Three.js · Vercel
+
+## Getting started
+
 ```bash
-python3 -m http.server 8000   # then open http://localhost:8000
+git clone https://github.com/danielh325/3D-CURE-website.git
+cd 3D-CURE-website
+python3 -m http.server 8000   # open http://localhost:8000
 ```
+
+Every push to `main` deploys the site.
+
+## Project structure
+
+```
+index.html        the site
+pages/            standalone portfolio section and earlier versions
+assets/css, js/   styles and scripts
+assets/models/    original print files (.stl) and the web copy
+```
+
+## Limitations
+
+The 3D view turns on its own and cannot be dragged or zoomed.
+
+---
+
+<div align="center">
+
+**Eunchan (Daniel) Hwang** · BME + CS at Duke
+
+[Portfolio](https://danielh325.github.io/eunchan/) · [GitHub](https://github.com/danielh325) · [LinkedIn](https://www.linkedin.com/in/eunchan-hwang) · [Google Scholar](https://scholar.google.com/citations?user=YrZVmdQAAAAJ) · [Email](mailto:eunchan.hwang@duke.edu)
+
+</div>
