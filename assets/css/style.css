@@ -233,13 +233,12 @@ p, dt, figcaption { text-wrap: pretty; }
     background: radial-gradient(90% 110% at 72% 42%, #be2333 0%, #a81a29 45%, #6d0f1b 100%);
     color: #fff;
 }
-/* Perforations like the brace's own, which the glass above them blurs */
+/* Voronoi cells like the openings in a printed brace, which the glass above them blurs */
 .stage::before {
     content: ""; position: absolute; inset: 0;
-    background:
-        radial-gradient(circle, rgb(60 0 10 / 0.34) 17px, transparent 18px) 0 0 / 92px 92px,
-        radial-gradient(circle, rgb(60 0 10 / 0.34) 17px, transparent 18px) 46px 46px / 92px 92px;
-    mask-image: linear-gradient(100deg, #000 10%, transparent 72%);
+    background: url("../images/web/voronoi.svg") 0 0 / 560px;
+    opacity: 0.36;
+    mask-image: linear-gradient(100deg, #000 10%, transparent 78%);
 }
 #features .stage { min-height: 770px; }
 .stage .brace { position: absolute; inset: 0 0 0 36%; }
@@ -296,7 +295,7 @@ details[open] > summary::before { rotate: 45deg; }
 
 /* ---------- Contact ---------- */
 .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; padding: clamp(24px, 4.5vw, 56px); }
-/* Positioned, so they paint above the perforations */
+/* Positioned, so they paint above the pattern */
 .contact-copy, form { position: relative; }
 .contact-copy p { max-width: 34ch; margin-top: 16px; font-size: 1.1875rem; }
 address { display: grid; justify-items: start; gap: 4px; margin-top: 28px; font-style: normal; }
