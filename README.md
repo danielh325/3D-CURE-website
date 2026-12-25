@@ -21,14 +21,15 @@
 
 ## Highlights
 
-- **Real 3D model:** the home page shows an actual hand-brace design, turning in the browser.
+- **Real 3D model:** the home page shows an actual hand-brace design, live in the browser. Drag it to turn it.
 - **From scan to fitting:** the process section explains how a device is made.
 - **Search-ready:** structured data for the organization, website and FAQ, plus a sitemap.
-- **Dark mode** and a responsive layout.
+- **Glass controls** over the content, with solid versions for people who turn transparency off.
+- **Dark mode** and layouts for phone, tablet and desktop.
 
 ## How it works
 
-Plain HTML, CSS and JavaScript with no build step. Three.js and `STLLoader` render the brace. The site loads `hand-brace-web.stl`, a 2.2 MB copy of the 16.6 MB original print file, so it appears quickly. The contact form posts to Formspree.
+Plain HTML, CSS and JavaScript with no build step. Three.js renders the brace from `hand-brace.bin`, a 0.7 MB copy of the 16.6 MB original print file. A still image shows until it loads, and stays if the browser cannot draw 3D. The contact form posts to Formspree.
 
 ## Tech stack
 
@@ -50,12 +51,13 @@ Every push to `main` deploys the site.
 index.html        the site
 pages/            standalone portfolio section and earlier versions
 assets/css, js/   styles and scripts
-assets/models/    original print files (.stl) and the web copy
+assets/models/    original print files (.stl) and the web copy (.bin)
+assets/images/web/ compressed images the site uses
 ```
 
 ## Limitations
 
-The 3D view turns on its own and cannot be dragged or zoomed.
+The 3D view turns left and right only, and cannot be zoomed.
 
 ---
 
